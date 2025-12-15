@@ -27,3 +27,4 @@ Eksik/Kalan:
 - Kategori “Daha fazla göster”/pagination henüz yok; butonla offset/limit eklenmeli.
 - Hero görselleri fallback; backend’den 3 görsel sağlamak istenirse API/config ile beslenmeli.
 - Checkout UI referans görseline göre sade iyileştirme yapılabilir; iyzico hâlâ taslak (bilerek).
+TODO: API docs
