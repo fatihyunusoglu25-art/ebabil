@@ -10,6 +10,7 @@ Full-stack uygulama: backend (Python) + frontend.
 - .env.example : Örnek env (gerçek .env repoya konmaz)
 
 ## Kurulum (Backend)
+```bash
 python -m venv .venv
 source .venv/Scripts/activate
 pip install -r requirements.txt
@@ -28,3 +29,4 @@ npm run dev
 
 ## Güvenlik
 .env GitHub'a gönderilmez.
+```
